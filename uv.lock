@@ -24,11 +24,23 @@ requires-dist = [{ name = "radicale", specifier = ">=3.7.8" }]
 
 [[package]]
 name = "libpass"
-version = "1.9.4"
+version = "1.9.5.post0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/b0/2d/953db970fa7bccd1d74e2870158878ab5b46776f3f34180ca49ce93c4ac8/libpass-1.9.4.tar.gz", hash = "sha256:4ff9a5ebf51aad1e8164453bc29c4a06926cf175a9501d87205612ba247f3cbd", size = 704877, upload-time = "2026-10-17T07:49:01.714Z" }
+dependencies = [
+    { name = "passlib" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/97/e6/cd64d08c62c57487fefb4541ad57c9bf0dd150ecf667653d6c2c18b65c53/libpass-1.9.5.post0.tar.gz", hash = "sha256:7bf9897875443c782f4eb41903d98350619a25d42e96506c9763661a83607631", size = 1428, upload-time = "2026-11-23T02:12:35.552Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/be/35/d08a8175f20cb453b3133845afce81378437730f5cd402bb411a5fd54841/libpass-1.9.4-py3-none-any.whl", hash = "sha256:a608621af2d7d64579957988fac287f230f88792c83a2d0f895afb05ee429489", size = 307138, upload-time = "2026-10-17T07:49:00.39Z" },
+    { url = "https://files.pythonhosted.org/packages/20/74/cdd364649f56c64253c1649a2e9b2a43e6e1c44bf28e720ccfe7da40ac7f/libpass-1.9.5.post0-py3-none-any.whl", hash = "sha256:763515f2563f59611697266bdffb7a891a4063fb3c11619c65679b59ac2bb6d1", size = 1492, upload-time = "2026-11-23T02:12:34.281Z" },
+]
+
+[[package]]
+name = "passlib"
+version = "1.9.5"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/4a/05/0c74404b2e028a949ab89eac270203dc151d3033656b60b2f71db9fea6dd/passlib-1.9.5.tar.gz", hash = "sha256:15d39a9b2044a86f341a2e443170e4e9a6d71fe0266fe28b91032a8ca723f8aa", size = 652472, upload-time = "2026-11-23T02:02:49.037Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/bb/2a/6e5e198b3e33c25746e60bd83cc2703bd24ff77a9afb7224dfb09cce54e2/passlib-1.9.5-py3-none-any.whl", hash = "sha256:c9dac9b4c56322a2b386f8d7d5d2f5056a20ed21c491a7ff24f0b2747f57c28e", size = 307281, upload-time = "2026-11-23T02:02:47.45Z" },
 ]
 
 [[package]]
